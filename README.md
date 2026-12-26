@@ -30,11 +30,13 @@ demand forecasting, payment analysis, and inventory optimization.
 - Focus waste reduction on Bakery and Dairy
 
 ## Run
+
+```bash
 pip install -r requirements.txt
 python src/generate_data.py
 python src/generate_inventory.py
 streamlit run src/app.py
-
+```
 ## Author
 Mohammadreza Mirzaesmaeili
 GitHub: github.com/miizanaaa
