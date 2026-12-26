@@ -1,0 +1,11 @@
+store_id,city,store_size,region
+STORE_01,Vienna,large,East
+STORE_02,Vienna,medium,East
+STORE_03,Graz,medium,South
+STORE_04,Linz,medium,North
+STORE_05,Salzburg,medium,West
+STORE_06,Innsbruck,small,West
+STORE_07,Klagenfurt,small,South
+STORE_08,Villach,small,South
+STORE_09,Wels,small,North
+STORE_10,St. Poelten,small,East

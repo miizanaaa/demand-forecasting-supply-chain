@@ -4,5 +4,6 @@ __pycache__/
 *.pyc
 .DS_Store
 Untitled.ipynb
-data/
+data/*
+!data/sample/
 models/
